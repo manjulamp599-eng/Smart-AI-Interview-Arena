@@ -1,0 +1,20 @@
+{
+  "name": "ai-mock-interview-arena",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm run db:setup && concurrently -n backend,frontend -c blue,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "db:setup": "node scripts/db-setup.js",
+    "db:migrate": "npm --prefix backend run db:migrate",
+    "db:seed": "npm --prefix backend run db:seed",
+    "db:status": "npm --prefix backend run db:status",
+    "lint": "npm --prefix frontend run lint",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test",
+    "db:verify": "node scripts/verify-db.js"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "prisma": "^8.0.0-rc.42"
+  }
+}

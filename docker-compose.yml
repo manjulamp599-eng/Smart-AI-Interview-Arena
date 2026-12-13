@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: ai_mock_interview_arena
+      POSTGRES_USER: arena_app
+      POSTGRES_PASSWORD: ArenaApp_2026_Local#K8
+    ports:
+      - "5432:5432"
+    volumes:
+      - arena_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U arena_app -d ai_mock_interview_arena"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+volumes:
+  arena_pgdata:
