@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Mock Interview Arena
 
 AI-powered adaptive technical interview platform built with React, Express, PostgreSQL and Prisma.
@@ -75,3 +76,7 @@ Landing page, registration/login, protected dashboard, interview setup, intervie
 ## Docker
 
 `docker-compose.yml` provides a PostgreSQL 17 container with persistent storage and health checking for environments with Docker available. The current Windows installation uses the installed PostgreSQL service.
+=======
+# Smart-AI-Interview-Arena
+Practice smarter with AI-powered mock interviews, personalized feedback, and interview performance analysis to boost your confidence and career readiness.
+>>>>>>> c3643aa8e2aeda256e0a669ae434e7efc131caf6
